@@ -1,0 +1,741 @@
+{
+ "source": {
+  "wikipedia": "https://en.wikipedia.org/w/index.php?title=List_of_largest_optical_reflecting_telescopes&oldid=1380348596",
+  "exported": "2026-11-13",
+  "earthImage": "NASA Blue Marble Next Generation (December 2004), public domain"
+ },
+ "sites": [
+  {
+   "id": "site-3",
+   "name": "Mauna Kea Observatories",
+   "label": "Maunakea",
+   "major": true,
+   "lat": 19.8263,
+   "lng": -155.4744,
+   "collectingArea": 289.9,
+   "largestAperture": 10.0,
+   "telescopes": [
+    {
+     "name": "Keck 1",
+     "aperture": 10.0,
+     "apertureNote": null,
+     "firstLight": 1993,
+     "wiki": "https://en.wikipedia.org/wiki/Keck_telescope"
+    },
+    {
+     "name": "Keck 2",
+     "aperture": 10.0,
+     "apertureNote": null,
+     "firstLight": 1996,
+     "wiki": "https://en.wikipedia.org/wiki/Keck_telescope"
+    },
+    {
+     "name": "Subaru",
+     "aperture": 8.2,
+     "apertureNote": null,
+     "firstLight": 1999,
+     "wiki": "https://en.wikipedia.org/wiki/Subaru_(telescope)"
+    },
+    {
+     "name": "Gemini North",
+     "aperture": 8.1,
+     "apertureNote": null,
+     "firstLight": 1999,
+     "wiki": "https://en.wikipedia.org/wiki/Gemini_telescope"
+    },
+    {
+     "name": "United Kingdom Infrared Telescope",
+     "aperture": 3.8,
+     "apertureNote": null,
+     "firstLight": 1979,
+     "wiki": "https://en.wikipedia.org/wiki/United_Kingdom_Infrared_Telescope"
+    },
+    {
+     "name": "Canada-France-Hawaii Telescope",
+     "aperture": 3.58,
+     "apertureNote": null,
+     "firstLight": 1979,
+     "wiki": "https://en.wikipedia.org/wiki/Canada-France-Hawaii_Telescope"
+    },
+    {
+     "name": "NASA Infrared Telescope Facility",
+     "aperture": 3.0,
+     "apertureNote": null,
+     "firstLight": 1979,
+     "wiki": "https://en.wikipedia.org/wiki/NASA_Infrared_Telescope_Facility"
+    }
+   ]
+  },
+  {
+   "id": "site-5",
+   "name": "Paranal Observatory",
+   "label": "Paranal",
+   "major": true,
+   "lat": -24.6275,
+   "lng": -70.4042,
+   "collectingArea": 224.4,
+   "largestAperture": 8.2,
+   "telescopes": [
+    {
+     "name": "VLT UT1 – Antu",
+     "aperture": 8.2,
+     "apertureNote": null,
+     "firstLight": 1998,
+     "wiki": "https://en.wikipedia.org/wiki/Very_Large_Telescope"
+    },
+    {
+     "name": "VLT UT2 – Kueyen",
+     "aperture": 8.2,
+     "apertureNote": null,
+     "firstLight": 1999,
+     "wiki": "https://en.wikipedia.org/wiki/Very_Large_Telescope"
+    },
+    {
+     "name": "VLT UT3 – Melipal",
+     "aperture": 8.2,
+     "apertureNote": null,
+     "firstLight": 2000,
+     "wiki": "https://en.wikipedia.org/wiki/Very_Large_Telescope"
+    },
+    {
+     "name": "VLT UT4 – Yepun",
+     "aperture": 8.2,
+     "apertureNote": null,
+     "firstLight": 2001,
+     "wiki": "https://en.wikipedia.org/wiki/Very_Large_Telescope"
+    },
+    {
+     "name": "VISTA",
+     "aperture": 4.1,
+     "apertureNote": null,
+     "firstLight": 2009,
+     "wiki": "https://en.wikipedia.org/wiki/VISTA_(telescope)"
+    }
+   ]
+  },
+  {
+   "id": "site-0",
+   "name": "Mount Graham International Observatory",
+   "label": "Mt Graham",
+   "major": true,
+   "lat": 32.7013,
+   "lng": -109.8891,
+   "collectingArea": 111.2,
+   "largestAperture": 11.9,
+   "telescopes": [
+    {
+     "name": "Large Binocular Telescope",
+     "aperture": 11.9,
+     "apertureNote": "combined",
+     "firstLight": 2005,
+     "wiki": "https://en.wikipedia.org/wiki/Large_Binocular_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-1",
+   "name": "Roque de los Muchachos Obs.",
+   "label": "La Palma",
+   "major": true,
+   "lat": 28.7566,
+   "lng": -17.892,
+   "collectingArea": 108.9,
+   "largestAperture": 10.4,
+   "telescopes": [
+    {
+     "name": "Gran Telescopio Canarias",
+     "aperture": 10.4,
+     "apertureNote": null,
+     "firstLight": 2006,
+     "wiki": "https://en.wikipedia.org/wiki/Gran_Telescopio_Canarias"
+    },
+    {
+     "name": "William Herschel Telescope",
+     "aperture": 4.2,
+     "apertureNote": null,
+     "firstLight": 1987,
+     "wiki": "https://en.wikipedia.org/wiki/William_Herschel_Telescope"
+    },
+    {
+     "name": "Telescopio Nazionale Galileo",
+     "aperture": 3.58,
+     "apertureNote": null,
+     "firstLight": 1997,
+     "wiki": "https://en.wikipedia.org/wiki/Telescopio_Nazionale_Galileo"
+    }
+   ]
+  },
+  {
+   "id": "site-6",
+   "name": "Cerro Pachón (CTIO)",
+   "label": "Cerro Pachón",
+   "major": true,
+   "lat": -30.2407,
+   "lng": -70.7367,
+   "collectingArea": 96.9,
+   "largestAperture": 8.1,
+   "telescopes": [
+    {
+     "name": "Gemini South",
+     "aperture": 8.1,
+     "apertureNote": null,
+     "firstLight": 2001,
+     "wiki": "https://en.wikipedia.org/wiki/Gemini_telescope"
+    },
+    {
+     "name": "Simonyi Survey Telescope",
+     "aperture": 6.4,
+     "apertureNote": "effective",
+     "firstLight": 2025,
+     "wiki": "https://en.wikipedia.org/wiki/Vera_C._Rubin_Observatory"
+    },
+    {
+     "name": "SOAR",
+     "aperture": 4.1,
+     "apertureNote": null,
+     "firstLight": 2002,
+     "wiki": "https://en.wikipedia.org/wiki/SOAR_telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-2",
+   "name": "McDonald Observatory",
+   "label": "McDonald",
+   "major": true,
+   "lat": 30.6814,
+   "lng": -104.0147,
+   "collectingArea": 78.5,
+   "largestAperture": 10.0,
+   "telescopes": [
+    {
+     "name": "Hobby–Eberly Telescope",
+     "aperture": 10.0,
+     "apertureNote": "effective",
+     "firstLight": 1997,
+     "wiki": "https://en.wikipedia.org/wiki/Hobby–Eberly_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-4",
+   "name": "South African Astronomical Obs.",
+   "label": "Sutherland",
+   "major": true,
+   "lat": -32.3759,
+   "lng": 20.8108,
+   "collectingArea": 66.5,
+   "largestAperture": 9.2,
+   "telescopes": [
+    {
+     "name": "Southern African Large Telescope",
+     "aperture": 9.2,
+     "apertureNote": "effective",
+     "firstLight": 2005,
+     "wiki": "https://en.wikipedia.org/wiki/Southern_African_Large_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-7",
+   "name": "Las Campanas Obs.",
+   "label": "Las Campanas",
+   "major": false,
+   "lat": -29.015,
+   "lng": -70.6917,
+   "collectingArea": 66.4,
+   "largestAperture": 6.5,
+   "telescopes": [
+    {
+     "name": "Magellan 1",
+     "aperture": 6.5,
+     "apertureNote": null,
+     "firstLight": 2000,
+     "wiki": "https://en.wikipedia.org/wiki/Magellan_(Telescopes)"
+    },
+    {
+     "name": "Magellan 2",
+     "aperture": 6.5,
+     "apertureNote": null,
+     "firstLight": 2002,
+     "wiki": "https://en.wikipedia.org/wiki/Magellan_(Telescopes)"
+    }
+   ]
+  },
+  {
+   "id": "site-8",
+   "name": "Cerro Chajnantor",
+   "label": "Chajnantor",
+   "major": false,
+   "lat": -22.9867,
+   "lng": -67.7422,
+   "collectingArea": 33.2,
+   "largestAperture": 6.5,
+   "telescopes": [
+    {
+     "name": "Tokyo Atacama Observatory",
+     "aperture": 6.5,
+     "apertureNote": null,
+     "firstLight": 2024,
+     "wiki": "https://en.wikipedia.org/wiki/University_of_Tokyo_Atacama_Observatory"
+    }
+   ]
+  },
+  {
+   "id": "site-9",
+   "name": "F. L. Whipple Obs.",
+   "label": "Mt Hopkins",
+   "major": false,
+   "lat": 31.6883,
+   "lng": -110.885,
+   "collectingArea": 33.2,
+   "largestAperture": 6.5,
+   "telescopes": [
+    {
+     "name": "MMT",
+     "aperture": 6.5,
+     "apertureNote": null,
+     "firstLight": 2000,
+     "wiki": "https://en.wikipedia.org/wiki/MMT_Observatory"
+    }
+   ]
+  },
+  {
+   "id": "site-10",
+   "name": "Special Astrophysical Obs.",
+   "label": "Zelenchukskaya",
+   "major": false,
+   "lat": 43.6468,
+   "lng": 41.4404,
+   "collectingArea": 28.3,
+   "largestAperture": 6.0,
+   "telescopes": [
+    {
+     "name": "BTA-6",
+     "aperture": 6.0,
+     "apertureNote": null,
+     "firstLight": 1975,
+     "wiki": "https://en.wikipedia.org/wiki/BTA-6"
+    }
+   ]
+  },
+  {
+   "id": "site-17",
+   "name": "Haleakala Observatory",
+   "label": "Haleakalā",
+   "major": false,
+   "lat": 20.7068,
+   "lng": -156.2562,
+   "collectingArea": 23.1,
+   "largestAperture": 4.0,
+   "telescopes": [
+    {
+     "name": "Daniel K. Inouye Solar Telescope",
+     "aperture": 4.0,
+     "apertureNote": null,
+     "firstLight": 2019,
+     "wiki": "https://en.wikipedia.org/wiki/Daniel_K._Inouye_Solar_Telescope"
+    },
+    {
+     "name": "3.67 m AEOS Telescope",
+     "aperture": 3.67,
+     "apertureNote": null,
+     "firstLight": 1996,
+     "wiki": "https://en.wikipedia.org/wiki/3.67_m_Advanced_Electro_Optical_System_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-15",
+   "name": "ARIES Devasthal Observatory",
+   "label": "Devasthal",
+   "major": false,
+   "lat": 29.3617,
+   "lng": 79.685,
+   "collectingArea": 22.7,
+   "largestAperture": 4.0,
+   "telescopes": [
+    {
+     "name": "International Liquid Mirror Telescope",
+     "aperture": 4.0,
+     "apertureNote": null,
+     "firstLight": 2022,
+     "wiki": "https://en.wikipedia.org/wiki/International_Liquid_Mirror_Telescope"
+    },
+    {
+     "name": "3.6 m Devasthal Optical Telescope",
+     "aperture": 3.6,
+     "apertureNote": null,
+     "firstLight": 2016,
+     "wiki": "https://en.wikipedia.org/wiki/3.6_m_Devasthal_Optical_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-16",
+   "name": "Kitt Peak National Obs.",
+   "label": "Kitt Peak",
+   "major": false,
+   "lat": 31.9634,
+   "lng": -111.6,
+   "collectingArea": 22.2,
+   "largestAperture": 4.0,
+   "telescopes": [
+    {
+     "name": "Nicholas U. Mayall 4 m",
+     "aperture": 4.0,
+     "apertureNote": null,
+     "firstLight": 1973,
+     "wiki": "https://en.wikipedia.org/wiki/Nicholas_U._Mayall_Telescope"
+    },
+    {
+     "name": "WIYN Telescope",
+     "aperture": 3.5,
+     "apertureNote": null,
+     "firstLight": 1994,
+     "wiki": "https://en.wikipedia.org/wiki/WIYN_Observatory"
+    }
+   ]
+  },
+  {
+   "id": "site-11",
+   "name": "Palomar Observatory",
+   "label": "Palomar",
+   "major": false,
+   "lat": 33.3563,
+   "lng": -116.8649,
+   "collectingArea": 20.3,
+   "largestAperture": 5.08,
+   "telescopes": [
+    {
+     "name": "Hale Telescope",
+     "aperture": 5.08,
+     "apertureNote": null,
+     "firstLight": 1949,
+     "wiki": "https://en.wikipedia.org/wiki/Hale_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-20",
+   "name": "La Silla Observatory",
+   "label": "La Silla",
+   "major": false,
+   "lat": -29.2589,
+   "lng": -70.7338,
+   "collectingArea": 20.1,
+   "largestAperture": 3.58,
+   "telescopes": [
+    {
+     "name": "New Technology Telescope",
+     "aperture": 3.58,
+     "apertureNote": null,
+     "firstLight": 1989,
+     "wiki": "https://en.wikipedia.org/wiki/New_Technology_Telescope"
+    },
+    {
+     "name": "ESO 3.6 m Telescope",
+     "aperture": 3.57,
+     "apertureNote": null,
+     "firstLight": 1977,
+     "wiki": "https://en.wikipedia.org/wiki/ESO_3.6_m_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-12",
+   "name": "Beijing Astronomical Obs.",
+   "label": "Xinglong",
+   "major": false,
+   "lat": 40.3958,
+   "lng": 117.5759,
+   "collectingArea": 18.9,
+   "largestAperture": 4.9,
+   "telescopes": [
+    {
+     "name": "LAMOST",
+     "aperture": 4.9,
+     "apertureNote": "effective",
+     "firstLight": 2008,
+     "wiki": "https://en.wikipedia.org/wiki/LAMOST"
+    }
+   ]
+  },
+  {
+   "id": "site-13",
+   "name": "Lowell Observatory",
+   "label": "Lowell",
+   "major": false,
+   "lat": 34.7444,
+   "lng": -111.422,
+   "collectingArea": 14.5,
+   "largestAperture": 4.3,
+   "telescopes": [
+    {
+     "name": "Lowell Discovery Telescope",
+     "aperture": 4.3,
+     "apertureNote": null,
+     "firstLight": 2012,
+     "wiki": "https://en.wikipedia.org/wiki/Lowell_Discovery_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-14",
+   "name": "Cerro Tololo Inter-American Obs.",
+   "label": "Cerro Tololo",
+   "major": false,
+   "lat": -30.1697,
+   "lng": -70.8065,
+   "collectingArea": 12.6,
+   "largestAperture": 4.0,
+   "telescopes": [
+    {
+     "name": "Víctor M. Blanco Telescope",
+     "aperture": 4.0,
+     "apertureNote": null,
+     "firstLight": 1976,
+     "wiki": "https://en.wikipedia.org/wiki/Víctor_M._Blanco_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-18",
+   "name": "Eastern Anatolia Observatory",
+   "label": "Erzurum",
+   "major": false,
+   "lat": 39.7807,
+   "lng": 41.2265,
+   "collectingArea": 12.6,
+   "largestAperture": 4.0,
+   "telescopes": [
+    {
+     "name": "DAG Telescope",
+     "aperture": 4.0,
+     "apertureNote": null,
+     "firstLight": 2025,
+     "wiki": "https://en.wikipedia.org/wiki/DAG_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-19",
+   "name": "Australian Astronomical Obs.",
+   "label": "Siding Spring",
+   "major": false,
+   "lat": -31.2754,
+   "lng": 149.067,
+   "collectingArea": 11.9,
+   "largestAperture": 3.89,
+   "telescopes": [
+    {
+     "name": "Anglo-Australian Telescope",
+     "aperture": 3.89,
+     "apertureNote": null,
+     "firstLight": 1974,
+     "wiki": "https://en.wikipedia.org/wiki/Anglo-Australian_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-21",
+   "name": "Calar Alto Obs.",
+   "label": "Calar Alto",
+   "major": false,
+   "lat": 37.2236,
+   "lng": -2.5461,
+   "collectingArea": 9.6,
+   "largestAperture": 3.5,
+   "telescopes": [
+    {
+     "name": "MPI - CAHA 3.5 m",
+     "aperture": 3.5,
+     "apertureNote": null,
+     "firstLight": 1984,
+     "wiki": "https://en.wikipedia.org/wiki/Max_Planck_Institute_for_Astronomy"
+    }
+   ]
+  },
+  {
+   "id": "site-22",
+   "name": "Starfire Optical Range",
+   "label": "Starfire",
+   "major": false,
+   "lat": 34.9643,
+   "lng": -106.463,
+   "collectingArea": 9.6,
+   "largestAperture": 3.5,
+   "telescopes": [
+    {
+     "name": "USAF Starfire 3.5 m",
+     "aperture": 3.5,
+     "apertureNote": null,
+     "firstLight": 1994,
+     "wiki": "https://en.wikipedia.org/wiki/Starfire_Optical_Range"
+    }
+   ]
+  },
+  {
+   "id": "site-23",
+   "name": "Harold E. Holt Naval Communication Station",
+   "label": "Exmouth",
+   "major": false,
+   "lat": -21.8957,
+   "lng": 114.0899,
+   "collectingArea": 9.6,
+   "largestAperture": 3.5,
+   "telescopes": [
+    {
+     "name": "Space Surveillance Telescope",
+     "aperture": 3.5,
+     "apertureNote": null,
+     "firstLight": 2011,
+     "wiki": "https://en.wikipedia.org/wiki/Space_Surveillance_Telescope"
+    }
+   ]
+  },
+  {
+   "id": "site-24",
+   "name": "Apache Point Obs.",
+   "label": "Apache Point",
+   "major": false,
+   "lat": 32.7803,
+   "lng": -105.8203,
+   "collectingArea": 9.5,
+   "largestAperture": 3.48,
+   "telescopes": [
+    {
+     "name": "Astrophysical Research Consortium",
+     "aperture": 3.48,
+     "apertureNote": null,
+     "firstLight": 1994,
+     "wiki": "https://en.wikipedia.org/wiki/Astrophysical_Research_Consortium"
+    }
+   ]
+  },
+  {
+   "id": "site-25",
+   "name": "Mount Gargash",
+   "label": "Mt Gargash",
+   "major": false,
+   "lat": 33.6743,
+   "lng": 51.3189,
+   "collectingArea": 9.1,
+   "largestAperture": 3.4,
+   "telescopes": [
+    {
+     "name": "Iranian National Observatory",
+     "aperture": 3.4,
+     "apertureNote": null,
+     "firstLight": 2022,
+     "wiki": "https://en.wikipedia.org/wiki/Iranian_National_Observatory"
+    }
+   ]
+  },
+  {
+   "id": "site-26",
+   "name": "Lick Observatory",
+   "label": "Lick",
+   "major": false,
+   "lat": 37.343,
+   "lng": -121.6371,
+   "collectingArea": 7.3,
+   "largestAperture": 3.05,
+   "telescopes": [
+    {
+     "name": "Shane Telescope",
+     "aperture": 3.05,
+     "apertureNote": null,
+     "firstLight": 1959,
+     "wiki": "https://en.wikipedia.org/wiki/C._Donald_Shane_telescope"
+    }
+   ]
+  }
+ ],
+ "planned": [
+  {
+   "id": "planned-0",
+   "name": "Extremely Large Telescope",
+   "lat": -24.5893,
+   "lng": -70.1916,
+   "aperture": 39.5,
+   "apertureNote": null,
+   "collectingArea": 1225.4,
+   "location": "Chile",
+   "status": "39.5 m (1,560 in). Construction began in 2018, first light planned in 2029.",
+   "firstLightPlanned": 2029.0,
+   "needsUpdate": false,
+   "wiki": "https://en.wikipedia.org/wiki/Extremely_Large_Telescope"
+  },
+  {
+   "id": "planned-1",
+   "name": "Thirty Meter Telescope",
+   "lat": 19.8327,
+   "lng": -155.4816,
+   "aperture": 30.0,
+   "apertureNote": null,
+   "collectingArea": 706.9,
+   "location": "Hawaii, USA",
+   "status": "30 m (1,200 in). Construction began in 2014 but halted in 2015; as of 2025 it has not resumed.",
+   "firstLightPlanned": null,
+   "needsUpdate": false,
+   "wiki": "https://en.wikipedia.org/wiki/Thirty_Meter_Telescope"
+  },
+  {
+   "id": "planned-2",
+   "name": "Giant Magellan Telescope",
+   "lat": -29.0483,
+   "lng": -70.6836,
+   "aperture": 21.4,
+   "apertureNote": "effective",
+   "collectingArea": 359.7,
+   "location": "Chile",
+   "status": "seven 8.4 m mirrors on a single mount. This provides an effective aperture equivalent to a 21.4 m mirror and the resolving power equivalent to a 24.5 m mirror. First light planned in 2029.",
+   "firstLightPlanned": 2029.0,
+   "needsUpdate": false,
+   "wiki": "https://en.wikipedia.org/wiki/Giant_Magellan_Telescope"
+  },
+  {
+   "id": "planned-3",
+   "name": "San Pedro Martir Telescope",
+   "lat": 31.0439,
+   "lng": -115.4637,
+   "aperture": 6.5,
+   "apertureNote": null,
+   "collectingArea": 33.2,
+   "location": "Baja California, Mexico",
+   "status": "6.5 m (260 in). First light planned in 2023.",
+   "firstLightPlanned": 2023.0,
+   "needsUpdate": true,
+   "wiki": "https://en.wikipedia.org/wiki/San_Pedro_Martir_Telescope"
+  },
+  {
+   "id": "planned-4",
+   "name": "Magdalena Ridge Observatory Interferometer",
+   "lat": 33.9767,
+   "lng": -107.185,
+   "aperture": 4.4,
+   "apertureNote": "effective",
+   "collectingArea": 15.2,
+   "location": "New Mexico, USA",
+   "status": "An optical interferometer array with ten 1.4 m (55 in) telescopes. The light gathering power is equivalent to a 4.4 m (170 in) single aperture. The first telescope was installed in 2016; construction was paused in 2019 due to insufficient funding and resumed in 2021.",
+   "firstLightPlanned": null,
+   "needsUpdate": false,
+   "wiki": "https://en.wikipedia.org/wiki/Magdalena_Ridge_Observatory_Interferometer"
+  },
+  {
+   "id": "planned-5",
+   "name": "Timau National Observatory",
+   "lat": -9.5971,
+   "lng": 123.9472,
+   "aperture": 3.8,
+   "apertureNote": null,
+   "collectingArea": 11.3,
+   "location": "Indonesia",
+   "status": "3.8 m (150 in). Construction expected to be completed by early 2025.",
+   "firstLightPlanned": null,
+   "needsUpdate": true,
+   "wiki": "https://en.wikipedia.org/wiki/Timau_National_Observatory"
+  }
+ ]
+}

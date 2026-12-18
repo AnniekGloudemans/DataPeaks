@@ -1,0 +1,31 @@
+/public/
+node_modules/
+dist/
+server.log
+.server.pid
+.DS_Store
+
+# Personal notes and guides: kept on this computer only
+/CLAUDE.md
+/WEBSITE-GUIDE.md
+
+# Old Hugo blog: kept on this computer only, not part of the DataPeaks repository
+/content/
+/static/
+/themes/
+/hugo.toml
+/deploy.sh
+/build_algolia_index.sh
+/.hugo_build.lock
+
+# Screenshots and full-size originals of banner photos (the site uses banner.jpg)
+/banner-previews/
+banner-original.*
+banner-old.*
+
+# Draft visualizations (folders starting with "_"): local only until renamed
+/DataPeaks/src/visualizations/_*/
+
+# Unused banner photos: kept on this computer only
+/DataPeaks/src/visualizations/whale-migration/banner1.jpg
+/DataPeaks/src/visualizations/whale-migration/banner_sky.jpg

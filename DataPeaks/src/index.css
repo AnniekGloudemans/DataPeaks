@@ -1,0 +1,50 @@
+:root {
+  --bg: #fff;
+  --text: #404040;
+  --text-muted: #808080;
+  --text-faint: #a3a3a3;
+  --border: #eee;
+  --primary: #0085a1;
+  --link: #337ab7;
+  --tag-bg: #d6d6d6;
+  --hero-from: #1d3557;
+  --hero-to: #0085a1;
+
+  /* Loaded from Google Fonts in index.html */
+  --sans: Inter, 'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif;
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+
+  font: 17px/1.6 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: light dark;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16171d;
+    --text: #d4d4d8;
+    --text-muted: #9ca3af;
+    --text-faint: #6b7280;
+    --border: #2e303a;
+    --primary: #38bdf8;
+    --link: #7cb7ff;
+    --tag-bg: #2e303a;
+    --hero-from: #0f172a;
+    --hero-to: #0e5a70;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+a {
+  color: inherit;
+}
