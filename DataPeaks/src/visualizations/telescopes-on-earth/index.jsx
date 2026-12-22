@@ -17,8 +17,13 @@ export const meta = {
   tags: ['astronomy', 'telescopes', '3D globe'],
   // Which part of banner.jpg to show: horizontal then vertical (0% = top, 100% = bottom)
   bannerPosition: 'center 48%',
+  // The same for phones, where the sides of the photo are cut off: change the first value (0% = left, 100% = right)
+  bannerPositionPhone: '65% 48%',
   bannerLocation: 'Canada France Hawai\'i Telescope on Maunakea',
 }
+
+// Phones and tablets: the hint talks about tapping and pinching instead of clicking and scrolling
+const isTouchScreen = typeof window !== 'undefined' && window.matchMedia('(hover: none)').matches
 
 const fmtArea = (m2) => `${Math.round(m2).toLocaleString('en-US')} m²`
 const fmtYear = (y) => (y == null ? '' : String(Math.round(y)))
@@ -103,7 +108,11 @@ export default function TelescopesOnEarth() {
           {!ready && !loadError && <div className="tg-status">Loading globe…</div>}
           {loadError && <div className="tg-status">The globe could not be loaded.</div>}
           {ready && !selected && (
-            <div className="tg-hint">Drag to rotate · click the globe, then scroll to zoom · click a telescope site for details</div>
+            <div className="tg-hint">
+              {isTouchScreen
+                ? 'Drag to rotate · pinch to zoom · tap a site for details'
+                : 'Drag to rotate · click the globe, then scroll to zoom · click a telescope site for details'}
+            </div>
           )}
           {selected && (
             <DetailsPanel item={selected} onClose={() => globeRef.current?.select(null)} />
@@ -112,8 +121,10 @@ export default function TelescopesOnEarth() {
 
         <figcaption style={{ marginTop: '0.5em', fontSize: '0.9em', color: 'var(--text-muted)' }}>
           Each white column is an observing site with its height showing the total
-          collecting area of all telescopes there with apertures of 3 meters or more. 
-          Click on a site to see the list of telescopes and click the top left box to show future ground-based telescopes currently under construction.
+          collecting area of all telescopes there with apertures of 3 meters or more.{' '}
+          <span className="only-wide">Click on a site to see the list of telescopes and click the top left box to show future ground-based telescopes currently under construction.</span>
+          <span className="only-phone">Tap a site to see the list of telescopes and tap the top left box to show future ground-based telescopes currently under construction.</span>
+          {' '}
           Data:{' '}
           <a href={"https://en.wikipedia.org/wiki/List_of_largest_optical_reflecting_telescopes"}>Wikipedia</a> and Wikidata.
           Earth image: NASA Blue Marble.

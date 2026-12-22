@@ -54,7 +54,13 @@
 .intro-header.has-photo {
   position: relative;
   background-size: cover;
-  background-position: center;
+  background-position: var(--banner-position, center); /* bannerPosition in the page's meta */
+}
+@media (max-width: 600px) {
+  .intro-header.has-photo {
+    background-position: var(--banner-position-phone, center); /* bannerPositionPhone */
+    background-size: var(--banner-size-phone, cover); /* bannerZoomPhone */
+  }
 }
 
 /* Home page: a tall banner that shows most of the photo */
@@ -283,6 +289,53 @@
   margin-left: calc(50% - min(700px, 50vw - 24px));
 }
 
+.viz-wide iframe {
+  border-radius: 8px;
+}
+
+/* An embedded chart: wide on screens, tall on phones (the chart page shows its phone version there) */
+.viz-chart-frame {
+  aspect-ratio: 14 / 8;
+  min-height: 420px;
+  max-height: 85vh;
+}
+@media (max-width: 600px) {
+  .viz-chart-frame {
+    /* set per chart in its index.jsx (style "--phone-aspect"), e.g. taller for a flipped chart */
+    aspect-ratio: var(--phone-aspect, 3 / 5);
+    min-height: 0;
+    max-height: 85svh;
+  }
+}
+
+/* On phones, a "viz-phone-full" figure uses the full screen width (its caption keeps the text margins) */
+@media (max-width: 600px) {
+  .viz-wide.viz-phone-full {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+  }
+  .viz-phone-full iframe {
+    border-radius: 0;
+  }
+  .viz-phone-full figcaption {
+    padding: 0 24px;
+  }
+}
+
+/* Different text on phones and on wider screens:
+   <span className="only-wide">Hover over ...</span><span className="only-phone">Tap ...</span> */
+.only-phone {
+  display: none;
+}
+@media (max-width: 600px) {
+  .only-phone {
+    display: inline;
+  }
+  .only-wide {
+    display: none;
+  }
+}
+
 /* Story text that goes with a visualization */
 .viz-story {
   font-family: var(--serif);
@@ -301,6 +354,19 @@
 
 .viz-story p {
   margin: 0 0 1.2em;
+}
+
+/* Long links (a full web address) wrap instead of running off a phone screen */
+.viz-story a {
+  overflow-wrap: anywhere;
+}
+
+/* Phones: the page never scrolls sideways, so dragging inside a chart can't nudge the whole page */
+@media (max-width: 600px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
 }
 
 .back {

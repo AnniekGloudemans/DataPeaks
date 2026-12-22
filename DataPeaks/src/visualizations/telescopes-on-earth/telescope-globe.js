@@ -20,6 +20,9 @@ export const CONFIG = {
   atmosphereColor: '#9cc9ff',
   atmosphereAltitude: 0.15,
   startView: { lat: 12, lng: -100, altitude: 2.3 },
+  // Narrow frames (phones): start further out so the whole globe and its columns fit across the width
+  // (the globe plus this margin, in Earth radii, fits from the centre to each side)
+  fitHalfWidth: 1.6,
   flyToAltitude: 1.0,
   flyToOffset: { lat: -9, lng: 11 },        // camera stops a bit SE of the site: columns seen at an angle, site left of the panel
   flyMs: 1500,
@@ -28,6 +31,10 @@ export const CONFIG = {
   resumeRotationAfterMs: 8000,              // idle time before auto-rotation resumes
   starCount: 6000,
   labelAllSites: true,                      // false = only label sites with a >= 8 m telescope
+  // Narrow frames (phones): only the sites with a >= 8 m telescope are labelled (the others overlap),
+  // until the camera is closer than this (Earth radii above the surface), e.g. after tapping a site
+  narrowWidth: 640,                         // px; same breakpoint as telescopes-globe.css
+  allLabelsBelowAltitude: 1.3,
   // label names are set in Telescopes_on_Earth/export_globe_data.ipynb (LABELS)
   labelGap: 10,                             // px from the spike tip to the label's left edge
   // Labels of sites that sit almost on top of each other are moved apart by [dx, dy] px
@@ -87,16 +94,40 @@ export function createTelescopeGlobe(container, data, { earthImageUrl, onSelect 
       el.style.opacity = isVisible ? 1 : 0
       el.querySelector('.tg-label').style.pointerEvents = isVisible ? 'auto' : 'none'
     })
-    .pointOfView(CONFIG.startView)
 
-  const labelled = CONFIG.labelAllSites ? sites : sites.filter((d) => d.major)
+  const majorSites = sites.filter((d) => d.major)
+  let labelled = null
+  globe.pointOfView(startView()) // after the globe exists: the start view depends on its camera
+  globe.onZoom(() => updateLabels())
   render()
+
+  function isNarrow() {
+    return container.clientWidth < CONFIG.narrowWidth
+  }
+
+  // Start view, moved out on narrow frames so the globe fits across the width
+  function startView() {
+    const aspect = container.clientWidth / Math.max(1, container.clientHeight)
+    const halfFov = ((globe.camera().fov / 2) * Math.PI) / 180
+    const fitAltitude = CONFIG.fitHalfWidth / (Math.tan(halfFov) * aspect) - 1
+    return { ...CONFIG.startView, altitude: Math.max(CONFIG.startView.altitude, fitAltitude) }
+  }
+
+  // Which sites get a label: all, or on narrow frames only the major ones until zoomed in
+  function updateLabels() {
+    const all = CONFIG.labelAllSites && (!isNarrow() || globe.pointOfView().altitude < CONFIG.allLabelsBelowAltitude)
+    const next = all ? sites : majorSites
+    if (next === labelled) return
+    labelled = next
+    globe.htmlElementsData(labelled).htmlAltitude((d) => altitudeOf(d) + 0.01)
+  }
 
   function render() {
     globe.pointsData(showPlanned ? [...sites, ...planned] : sites)
     // re-setting the accessors makes globe.gl animate existing columns/labels to their new heights
     globe.pointAltitude(altitudeOf)
-    globe.htmlElementsData(labelled).htmlAltitude((d) => altitudeOf(d) + 0.01)
+    labelled = null
+    updateLabels()
   }
 
   // globe.gl places the element it is given at the spike tip and overwrites that element's
@@ -173,6 +204,7 @@ export function createTelescopeGlobe(container, data, { earthImageUrl, onSelect 
   // ---- Follow the container's size ----
   const resizeObserver = new ResizeObserver(() => {
     globe.width(container.clientWidth).height(container.clientHeight)
+    updateLabels()
   })
   resizeObserver.observe(container)
 

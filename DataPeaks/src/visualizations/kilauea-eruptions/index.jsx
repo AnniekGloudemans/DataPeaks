@@ -9,6 +9,8 @@ export const meta = {
   tags: ['volcanoes', 'Hawai\'i'],
   // Which part of banner.jpg to show: horizontal then vertical (0% = top, 100% = bottom)
   bannerPosition: 'center 90%',
+  // The same for phones, where the sides of the photo are cut off: change the first value (0% = left, 100% = right)
+  bannerPositionPhone: '60% 90%',
   // Where the banner photo was taken (shown with the photo credit)
   bannerLocation: 'Halemaʻumaʻu crater, Kīlauea',
 }
@@ -29,23 +31,27 @@ export default function KilaueaEruptions() {
         </p>
       </div>
 
-      <figure className="viz-wide" style={{ marginTop: '2em', marginBottom: '2em' }}>
+      <figure className="viz-wide viz-phone-full" style={{ marginTop: '2em', marginBottom: '2em' }}>
+        {/* "viz-chart-frame" (App.css) sets the frame's size: wide on screens, tall on phones,
+            where the chart shows its flipped version */}
         <iframe
+          className="viz-chart-frame"
           src={CHART_URL}
           title="Interactive scatter plot of maximum lava fountain height for each Kīlauea eruption episode"
           style={{
             display: 'block',
             width: '100%',
-            aspectRatio: '14 / 8',
-            minHeight: 420,
-            maxHeight: '85vh',
             border: 0,
-            borderRadius: 8,
+            // proportions on phones: '3 / 4' for the scrollable chart (PHONE_LAYOUT "scroll" in the notebook),
+            // '3 / 5' for the flipped one ("flipped")
+            '--phone-aspect': '3 / 4',
             background: '#000',
           }}
         />
         <figcaption style={{ marginTop: '0.5em', fontSize: '0.9em', color: 'var(--text-muted)' }}>
-          Hover over a point to see details for that episode. The point size shows how long the episode lasted, and the color and y-axis indicates the maximum fountain height. 
+          <span className="only-wide">Hover over a point to see details for that episode.</span>
+          <span className="only-phone">Tap a point to see details for that episode, and drag the bar under the chart to see other episodes.</span>
+          {' '}The point size shows how long the episode lasted, and the color and y-axis indicates the maximum fountain height. 
           Data: USGS Hawaiian Volcano Observatory. Last updated: 18 Dec. 2026.
         </figcaption>
       </figure>

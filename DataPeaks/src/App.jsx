@@ -6,15 +6,17 @@ const SITE = {
   tagline: 'A growing collection of data visualizations inspired by nature & people',
   // Which part of the home banner photo to show (0% = top, 100% = bottom)
   bannerPosition: 'center 75%',
+  // The same for phones, where the sides of the photo are cut off: change the first value (0% = left, 100% = right)
+  bannerPositionPhone: '50% 75%',
   // Credit shown on every banner photo. A page can override it with `bannerCredit` in its meta.
   photographer: 'Anniek Gloudemans',
   // Where the home banner photo was taken (leave empty to show only the credit)
   bannerLocation: 'Aurora Borealis in Iceland',
-  about: 'Hi, my name is Anniek Gloudemans. I\'m an astronomer by trade living on the beautiful island of Hawai\'i. I love being out in nature and capturing its beauty with my camera and data visualization.',
+  about: 'Hi, my name is Anniek Gloudemans. I\'m an astronomer by trade, living on the beautiful island of Hawai\'i. I love being out in nature and capturing its beauty with my camera and data visualization.',
 }
 
 // Each visualization lives in src/visualizations/<slug>/index.jsx and exports
-// `meta` ({ title, description, date?, tags?, bannerPosition?, bannerLocation?, bannerCredit? }) plus a default React component.
+// `meta` ({ title, description, date?, tags?, bannerPosition?, bannerPositionPhone?, bannerZoomPhone?, bannerLocation?, bannerCredit? }) plus a default React component.
 const modules = import.meta.glob('./visualizations/*/index.jsx', { eager: true })
 
 const visualizations = Object.entries(modules)
@@ -88,13 +90,24 @@ function Navbar() {
 
 // `position` picks which part of the photo stays visible when the banner crops it,
 // as a CSS background-position such as 'center 70%' (0% = top, 100% = bottom).
+// `positionPhone` is the same for phones (up to 600px wide); without it they use `position` too.
+// `zoomPhone` enlarges the photo on phones (1.6 = 1.6 times); then `positionPhone` can also move it up and down.
 // `location` and `credit` appear as a small caption in the corner of a banner photo.
-function Hero({ title, subheading, image, position = 'center', location, credit, tall = false }) {
+function Hero({ title, subheading, image, position = 'center', positionPhone = position, zoomPhone, location, credit, tall = false }) {
   const caption = [location, credit && `by ${credit}`].filter(Boolean).join(' · ')
   return (
     <header
       className={`intro-header${image ? ' has-photo' : ''}${tall ? ' tall' : ''}`}
-      style={image ? { backgroundImage: `url(${image})`, backgroundPosition: position } : undefined}
+      style={
+        image
+          ? {
+              backgroundImage: `url(${image})`,
+              '--banner-position': position,
+              '--banner-position-phone': positionPhone,
+              '--banner-size-phone': zoomPhone ? `auto ${zoomPhone * 100}%` : 'cover',
+            }
+          : undefined
+      }
     >
       <h1>{title}</h1>
       {subheading && (
@@ -147,6 +160,8 @@ function Home() {
         subheading={SITE.tagline}
         image={homeBanner}
         position={SITE.bannerPosition}
+        positionPhone={SITE.bannerPositionPhone}
+        zoomPhone={SITE.bannerZoomPhone}
         location={SITE.bannerLocation}
         credit={SITE.photographer}
         tall
@@ -183,6 +198,8 @@ function VisualizationPage({ viz }) {
         subheading={viz.meta.description}
         image={viz.banner}
         position={viz.meta.bannerPosition}
+        positionPhone={viz.meta.bannerPositionPhone}
+        zoomPhone={viz.meta.bannerZoomPhone}
         location={viz.meta.bannerLocation}
         credit={viz.meta.bannerCredit ?? SITE.photographer}
       />
